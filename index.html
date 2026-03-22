@@ -1,0 +1,135 @@
+  <!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erro - Pix Saldo aberto</title>
+    <style>
+        /* Estilos Globais */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: #ffffff;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Cabeçalho */
+        header {
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid #f0f0f0; /* Linha sutil opcional */
+        }
+
+        .back-button {
+            font-size: 54px;
+            color: #ff8c00;
+            text-decoration: none;
+            margin-right: auto;
+            cursor: pointer;
+        }
+
+        header h1 {
+            flex-grow: 1;
+            text-align: center;
+            font-size: 18px;
+            font-weight: 700;
+            color: #000;
+            margin-right: 24px; /* Compensação do botão de voltar */
+        }
+
+        /* Conteúdo Principal */
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* O Ícone de X Vermelho */
+        .error-icon-circle {
+            width: 80px;
+            height: 80px;
+            background-color: #ff6b5d; /* Tom coral/alaranjado do print */
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .error-icon-circle::after {
+            content: "✕";
+            color: white;
+            font-size: 35px;
+            font-weight: bold;
+        }
+
+        h2 {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: #000;
+        }
+
+        p {
+            font-size: 15px;
+            color: #666;
+            line-height: 1.4;
+            max-width: 300px;
+        }
+
+        /* Rodapé / Botão */
+        footer {
+            padding: 20px;
+        }
+
+        .btn-ok {
+            width: 100%;
+            background-color: #ff7a00; /* Laranja vibrante do Inter/Bancos */
+            color: white;
+            border: none;
+            padding: 15px;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            text-transform: uppercase;
+            cursor: pointer;
+        }
+
+        .btn-ok:active {
+            background-color: #e66e00;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="back-button">←</div>
+        <h1>Ordem a mercado</h1>
+    </header>
+
+    <main>
+        <div class="error-icon-circle"></div>
+        
+        <h2>Houve um erro por aqui</h2>
+        
+        <p>Não foi possível carregar os dados.Deixe em Dia Sua conta Para liberar  transações  Se o erro continuar, basta sair e entrar no app novamente.</p>
+    </main>
+
+    <footer>
+        <button class="btn-ok">OK</button>
+    </footer>
+
+</body>
+</html>
